@@ -1,322 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T04:12:05.426248",
+  "last_updated": "2026-11-30T03:40:47.553401",
   "sent_items": {
-    "8d6b6a0f50091c73": {
-      "date": "2026-10-29",
-      "title": "Why is this fingerprinting script creating bioweapons?",
-      "source": "hackernews"
-    },
-    "dff358d382967d76": {
-      "date": "2026-10-29",
-      "title": "Gemini 4 Carbon",
-      "source": "hackernews"
-    },
-    "5cd34593ee4697b1": {
-      "date": "2026-10-29",
-      "title": "The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand",
-      "source": "hackernews"
-    },
-    "9e705eaa01331e42": {
-      "date": "2026-10-29",
-      "title": "CNC Stone Carving",
-      "source": "hackernews"
-    },
-    "1c907ba4be911e5b": {
-      "date": "2026-10-29",
-      "title": "Formlabs Studio 1 $699 Resin Printer",
-      "source": "hackernews"
-    },
-    "2d5494d6cc3072a8": {
-      "date": "2026-10-29",
-      "title": "A Health Update",
-      "source": "hackernews"
-    },
-    "4bfc59df4e197fd1": {
-      "date": "2026-10-29",
-      "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-      "source": "hackernews"
-    },
-    "012821cdaf2eaff1": {
-      "date": "2026-10-29",
-      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
-      "source": "hackernews"
-    },
-    "4f1b34fd00adec42": {
-      "date": "2026-10-29",
-      "title": "MicroZig to Adopt Strict No LLM / No AI Policy",
-      "source": "hackernews"
-    },
-    "3a389809e57a68f3": {
-      "date": "2026-10-29",
-      "title": "The first wired XR glasses powered by Android XR",
-      "source": "hackernews"
-    },
-    "bb9b9d63f3ed40f4": {
-      "date": "2026-10-29",
-      "title": "throxy",
-      "source": "producthunt"
-    },
-    "2ba4cd6b615eb9d7": {
-      "date": "2026-10-29",
-      "title": "Genie 4",
-      "source": "producthunt"
-    },
-    "117e678c351228fa": {
-      "date": "2026-10-29",
-      "title": "AirPosture",
-      "source": "producthunt"
-    },
-    "5d6b87c8c71b0acd": {
-      "date": "2026-10-29",
-      "title": "OneDeploy",
-      "source": "producthunt"
-    },
-    "c8ce5c8c571b214e": {
-      "date": "2026-10-29",
-      "title": "WebAI by Opera",
-      "source": "producthunt"
-    },
-    "c33ed93883c70891": {
-      "date": "2026-10-29",
-      "title": "Hob",
-      "source": "producthunt"
-    },
-    "370eade1a390af5d": {
-      "date": "2026-10-29",
-      "title": "licenseal",
-      "source": "producthunt"
-    },
-    "263c0e8d215d4ff3": {
-      "date": "2026-10-29",
-      "title": "Dedica",
-      "source": "producthunt"
-    },
-    "1326005d83a0f35a": {
-      "date": "2026-10-29",
-      "title": "Lessons Learned: Wifi Server Disaster",
-      "source": "devto"
-    },
-    "cebb939e9b9b2f82": {
-      "date": "2026-10-29",
-      "title": "Four Ways a Test Can Lie to You",
-      "source": "devto"
-    },
-    "1e6a484c753bee60": {
-      "date": "2026-10-29",
-      "title": "MQTT Doesn't Have Message Queues. Inside the 2-Byte Protocol Powering Modern IoT.",
-      "source": "devto"
-    },
-    "1022e2f8e0efd12e": {
-      "date": "2026-10-29",
-      "title": "Accuracy vs Speed: Gemma 4 E2B Quantization Tradeoffs, BF16 to Q2_K",
-      "source": "devto"
-    },
-    "ea29ad709a9ba6a7": {
-      "date": "2026-10-29",
-      "title": "I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔",
-      "source": "devto"
-    },
-    "4107a01fc126632d": {
-      "date": "2026-10-29",
-      "title": "Mercury 3: When AI Is Fast Enough to Stay in the Loop",
-      "source": "devto"
-    },
-    "ca520f8471ba609e": {
-      "date": "2026-10-29",
-      "title": "Not the End, but a Shift: How AI Is Pushing Computer Science Toward Deeper Engineering",
-      "source": "devto"
-    },
-    "719139474c651452": {
-      "date": "2026-10-29",
-      "title": "Your SaaS Has 10,000 Users. Who Removes Their Access When They Leave?",
-      "source": "devto"
-    },
-    "bf93140cdc762222": {
-      "date": "2026-10-29",
-      "title": "What I learned building wfreq",
-      "source": "devto"
-    },
-    "829d497017752215": {
-      "date": "2026-10-29",
-      "title": "Are You a Python Developer or a Python Expert? 7 Tests I Failed Building 3 Desktop Apps",
-      "source": "devto"
-    },
-    "bbfc2ca772d59109": {
-      "date": "2026-10-29",
-      "title": "macro-inc / macro",
-      "source": "github"
-    },
-    "2f6ba8b59b6b739c": {
-      "date": "2026-10-29",
-      "title": "expo / skills",
-      "source": "github"
-    },
-    "361d8d37c3971cf9": {
-      "date": "2026-10-29",
-      "title": "ruvnet / RuView",
-      "source": "github"
-    },
-    "b784babd8db9829f": {
-      "date": "2026-10-29",
-      "title": "xiaolai / the-craft-of-selfteaching",
-      "source": "github"
-    },
-    "aa6b452fb675c833": {
-      "date": "2026-10-30",
-      "title": "We're releasing the weights of Mistral Large 4",
-      "source": "hackernews"
-    },
-    "dffa6111b0b1771a": {
-      "date": "2026-10-30",
-      "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
-      "source": "hackernews"
-    },
-    "cc94df8ce96b8f40": {
-      "date": "2026-10-30",
-      "title": "H.264 Is Magic (2016)",
-      "source": "hackernews"
-    },
-    "2fcdf3e17e015973": {
-      "date": "2026-10-30",
-      "title": "We ran AI agent swarms in Minecraft and Mindustry",
-      "source": "hackernews"
-    },
-    "69b74bd69c4ba10d": {
-      "date": "2026-10-30",
-      "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
-      "source": "hackernews"
-    },
-    "fb2ad309a3ec13de": {
-      "date": "2026-10-30",
-      "title": "El Niño Is Flooding California's Coasts with the Highest Tides to Come",
-      "source": "hackernews"
-    },
-    "842750ece1d95797": {
-      "date": "2026-10-30",
-      "title": "A Pig, the State, and War: Porco Rosso (Kurenai No Buta) (2014)",
-      "source": "hackernews"
-    },
-    "8e156b8007898f73": {
-      "date": "2026-10-30",
-      "title": "The Great American Rascal: Tom Sawyer at 150",
-      "source": "hackernews"
-    },
-    "26076a4ad0ede6c1": {
-      "date": "2026-10-30",
-      "title": "Show HN: I Turned DOOM into a Transformer",
-      "source": "hackernews"
-    },
-    "bfa557db1a4d96c5": {
-      "date": "2026-10-30",
-      "title": "Iterating Backwards in C",
-      "source": "hackernews"
-    },
-    "93f4e76d7d8b5c2f": {
-      "date": "2026-10-30",
-      "title": "IFTTT.ai",
-      "source": "producthunt"
-    },
-    "ab1737972e052087": {
-      "date": "2026-10-30",
-      "title": "Empacer",
-      "source": "producthunt"
-    },
-    "cffb170fc942fc52": {
-      "date": "2026-10-30",
-      "title": "StoreLocale",
-      "source": "producthunt"
-    },
-    "b8c0d4e70d165db2": {
-      "date": "2026-10-30",
-      "title": "AutoShelf 2.6",
-      "source": "producthunt"
-    },
-    "8e2eb9abf945ce12": {
-      "date": "2026-10-30",
-      "title": "Floot in ChatGPT",
-      "source": "producthunt"
-    },
-    "813684b27bf29b0d": {
-      "date": "2026-10-30",
-      "title": "Voxel51 Multimodal",
-      "source": "producthunt"
-    },
-    "cea9f393ecf17a8e": {
-      "date": "2026-10-30",
-      "title": "Polylane for ChatGPT",
-      "source": "producthunt"
-    },
-    "49cc78a3ba8afbb8": {
-      "date": "2026-10-30",
-      "title": "Suno MCP",
-      "source": "producthunt"
-    },
-    "6c6686c0a35727e0": {
-      "date": "2026-10-30",
-      "title": "milind-soni / OpenMausBot",
-      "source": "github"
-    },
-    "16f7fc85f764ecd5": {
-      "date": "2026-10-30",
-      "title": "CopilotKit / OpenBot",
-      "source": "github"
-    },
-    "92509c4f30bfa957": {
-      "date": "2026-10-30",
-      "title": "Donchitos / Claude-Code-Game-Studios",
-      "source": "github"
-    },
-    "51e0af3f7b8a5d8e": {
-      "date": "2026-10-30",
-      "title": "No Human Will Ever Write Code Better Than LLMs? Better at What?",
-      "source": "devto"
-    },
-    "9bbb7ebbf5213d85": {
-      "date": "2026-10-30",
-      "title": "Yes, {} + [] = 0. No, JavaScript Isn’t Broken",
-      "source": "devto"
-    },
-    "6f9d4d2f08e78c81": {
-      "date": "2026-10-30",
-      "title": "I Almost Paid ₹1,499 for Prime Video I Never Use. An Open-Source AI Model Caught It.",
-      "source": "devto"
-    },
-    "e7cea8aa70c1ec26": {
-      "date": "2026-10-30",
-      "title": "Every App Eventually Becomes a Dashboard. Please Make It Stop.",
-      "source": "devto"
-    },
-    "dadd3c3edc521580": {
-      "date": "2026-10-30",
-      "title": "Ghost in the Shell: Can a Log File Hijack an AI?",
-      "source": "devto"
-    },
-    "242a4ef30c7ff690": {
-      "date": "2026-10-30",
-      "title": "AI Engineering Is Easy. Do We Really Have to Change How We Work?",
-      "source": "devto"
-    },
-    "ab3f416909f3ea51": {
-      "date": "2026-10-30",
-      "title": "💀I'm the last mail carrier in the land of the dead. An open-weight model writes all the mail.",
-      "source": "devto"
-    },
-    "9ad783105dd6337b": {
-      "date": "2026-10-30",
-      "title": "I spent a year on dev, and I'm not happy about it...",
-      "source": "devto"
-    },
-    "3137e9d51d0fb542": {
-      "date": "2026-10-30",
-      "title": "Is Tech Actually Welcoming to Beginners, or Do We Just Say It Is?",
-      "source": "devto"
-    },
-    "a467c96d886a4818": {
-      "date": "2026-10-30",
-      "title": "Exorcist: a ghost hunter for your package.json",
-      "source": "devto"
-    },
     "6890dfa24a77946f": {
       "date": "2026-10-31",
       "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
@@ -4885,6 +4570,146 @@
     "f44fded8b37c9417": {
       "date": "2026-11-28",
       "title": "How to Add Crash Reporting and Session Replay to a React Native App",
+      "source": "devto"
+    },
+    "726cb17a94282561": {
+      "date": "2026-11-30",
+      "title": "Banned from Google?",
+      "source": "hackernews"
+    },
+    "391a8805ce46d4e1": {
+      "date": "2026-11-30",
+      "title": "If you want failover to work well, use it often",
+      "source": "hackernews"
+    },
+    "46f4a8a1bb1e495e": {
+      "date": "2026-11-30",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "source": "hackernews"
+    },
+    "39ddf24b717da94f": {
+      "date": "2026-11-30",
+      "title": "Claude and I found a dwarf planet candidate",
+      "source": "hackernews"
+    },
+    "9a5961f7f12fd285": {
+      "date": "2026-11-30",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "source": "hackernews"
+    },
+    "04048d64bc691229": {
+      "date": "2026-11-30",
+      "title": "Post-Quantum Encryption Adoption",
+      "source": "hackernews"
+    },
+    "36ed469d2d4e8172": {
+      "date": "2026-11-30",
+      "title": "Self-hosted software development factory",
+      "source": "hackernews"
+    },
+    "56047620beb78009": {
+      "date": "2026-11-30",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "source": "hackernews"
+    },
+    "4110d6929546353f": {
+      "date": "2026-11-30",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "source": "hackernews"
+    },
+    "61294944bcec8a81": {
+      "date": "2026-11-30",
+      "title": "How to Brew Solar Powered Coffee",
+      "source": "hackernews"
+    },
+    "3ff845b8a0dd4517": {
+      "date": "2026-11-30",
+      "title": "Aide",
+      "source": "producthunt"
+    },
+    "103858afdf4e900e": {
+      "date": "2026-11-30",
+      "title": "DeskVac",
+      "source": "producthunt"
+    },
+    "adf13b6386f08ad0": {
+      "date": "2026-11-30",
+      "title": "T-Scriptor for iPhone & iPad",
+      "source": "producthunt"
+    },
+    "78ce8c3ef6e6767c": {
+      "date": "2026-11-30",
+      "title": "Pulldog",
+      "source": "producthunt"
+    },
+    "d4e408f348b92524": {
+      "date": "2026-11-30",
+      "title": "mellow",
+      "source": "producthunt"
+    },
+    "ee7ce57d4d479e12": {
+      "date": "2026-11-30",
+      "title": "Bobble.do",
+      "source": "producthunt"
+    },
+    "cd11586c43073d6d": {
+      "date": "2026-11-30",
+      "title": "Voice Cursor",
+      "source": "producthunt"
+    },
+    "82c4e51005f39c22": {
+      "date": "2026-11-30",
+      "title": "Rudimate",
+      "source": "producthunt"
+    },
+    "57e9f2243c27490f": {
+      "date": "2026-11-30",
+      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+      "source": "devto"
+    },
+    "3dc084713f9ccabf": {
+      "date": "2026-11-30",
+      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "b4c10eee651dc093": {
+      "date": "2026-11-30",
+      "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly ",
+      "source": "devto"
+    },
+    "21cff4b3dc2fd2e6": {
+      "date": "2026-11-30",
+      "title": "No model grades the model. Then who grades the gate?",
+      "source": "devto"
+    },
+    "e02ac0a0191bf502": {
+      "date": "2026-11-30",
+      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+      "source": "devto"
+    },
+    "2e936e9b1f12221c": {
+      "date": "2026-11-30",
+      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+      "source": "devto"
+    },
+    "958c4c231e391193": {
+      "date": "2026-11-30",
+      "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
+      "source": "devto"
+    },
+    "8380a778f3d0a992": {
+      "date": "2026-11-30",
+      "title": "BeeLadybug: born from a daydream",
+      "source": "devto"
+    },
+    "5c822cadb22e885e": {
+      "date": "2026-11-30",
+      "title": "Node can finally mask WebSocket frames without a native addon",
+      "source": "devto"
+    },
+    "8dad5d466a070080": {
+      "date": "2026-11-30",
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
       "source": "devto"
     }
   }
